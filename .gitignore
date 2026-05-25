@@ -1,0 +1,20 @@
+# datasets
+datasets/
+
+# outputs/results
+results/
+clip_neighbors_guided/
+clip_neighbors_unguided/
+
+# generated images
+*.png
+
+# python cache
+__pycache__/
+*/__pycache__/
+
+# checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
